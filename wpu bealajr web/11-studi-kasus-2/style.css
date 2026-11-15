@@ -9,7 +9,15 @@
 }
 
 span {
-  text-decoration-color: blue;
+  color: white;
+}
+
+span2 {
+  color: rgb(0, 204, 204);
+}
+
+span1 {
+  color: blue;
 }
 
 h1, h2, h3 {
@@ -58,7 +66,8 @@ header .genre .tag {
 }
 
 main {
-  width: 900px;
+  width: 100%;
+  max-width: 900px;
   margin: 0 auto;
   padding: 20px;
   margin-top: -20px;
@@ -81,7 +90,152 @@ main .profile .artist {
   margin-bottom: 30px;
 }
 
-main .profile .artist .bio {
+main .profile .bio {
   max-width: 600px;
   margin: 0 auto;
+}
+
+main .profile .bio .p {
+  margin-bottom: 15px;
+}
+
+main .profile .stats {
+  margin-top: 35px;
+}
+
+main .profile .stats .item {
+  display: inline-block;
+  width: 150px;
+  padding: 20px;
+  background-color: rgba(225, 245, 245, 0.842);
+  margin: 10px 20px;
+  border-radius: 8px;
+  border: 2px solid rgb(145, 145, 255);
+}
+
+main .profile .stats .item .data {
+  font-size: 2em;
+  font-weight: bold;
+  color: blue;
+}
+
+main .profile .stats .item .exp {
+  font-size: 0.9em;
+  color: black;
+}
+
+main .discography {
+  margin: 50px 0;
+}
+
+main .discography h2 {
+  font-size: 2em;
+  margin: 0 auto;
+  background: radial-gradient(circle, blue 0%, #f5f5f5 100%);
+  border-radius: 12px;
+  padding-left: 30px;
+  padding-right: 30px;
+  width: fit-content;
+}
+
+main .links h2 {
+  font-size: 2em;
+  margin: 0 auto 35px;
+  background: radial-gradient(circle, blue 0%, azure 100%);
+  padding-left: 30px;
+  padding-right: 30px;
+  width: fit-content;
+}
+
+main .discography .photo {
+  text-align: center;
+}
+
+main .discography .photo .list {
+  display: inline-block;
+  vertical-align: top;
+  width: 200px;
+  margin: 15px;
+  padding: 15px;
+  background-color: azure;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
+  
+} 
+main .discography .photo .list img{
+  border-radius: 8px;
+  width: 100%;
+  margin: 15px auto;
+  margin-bottom: 10px;
+
+} 
+
+main .discography .photo .list h3{
+  font-size: 1.1em;
+  margin-bottom: 15px;
+}
+
+main .discography .photo .list p {
+  font-size: 0.9em;
+  color: black;
+  margin-bottom: 15px;
+}
+
+main .discography .photo .list .button {
+  display: inline-block;
+  background-color: rgb(9, 209, 209);
+  color: white;
+  padding: 0px 20px;
+  border-radius: 20px;
+  font-size: 0.9em;
+  text-decoration: none;
+}
+
+main .discography .photo .list .button:hover {
+  background-color: rgb(87, 87, 247);
+}
+
+main .links {
+  text-align: center;
+  padding: 40px 20px;
+  background-color: azure;
+  border-radius: 12px;
+  margin: 30px 20px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 0.2);
+}
+
+main .links .button {
+  display: inline-block;
+  background-color: black;
+  color: white;
+  padding: 12px 30px;
+  margin: 10px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+main .links .button:hover {
+  background-color: rgb(90, 90, 255);
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  background-color: black;
+  color: white;
+}
+
+footer p {
+  margin-bottom: 10px;
+}
+
+footer a {
+  color: blue;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
 }
